@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CYBER FRONT — سايبر فرونت | Cybersecurity News &amp; Intelligence</title>
+<meta name="description" content="CYBER FRONT: cybersecurity news and intelligence from Murtaza Media Network. Live CISA Known Exploited Vulnerabilities, NVD CVE feed with CVSS severity, threat dashboard, defensive security research. أخبار واستخبارات الأمن السيبراني.">
+<meta name="keywords" content="cybersecurity,CVE,CISA KEV,NVD,zero-day,threat intelligence,malware analysis,digital forensics,cloud security,أمن سيبراني,ثغرات">
+<meta name="author" content="Murtaza Media Network Editorial Desk">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://murtaza-omr.github.io/cyber-front-news/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CYBER FRONT — Murtaza Media Network">
+<meta property="og:title" content="CYBER FRONT — Cybersecurity News &amp; Intelligence">
+<meta property="og:description" content="Live exploited-vulnerability intelligence from CISA KEV and NVD, threat dashboard, defensive security research. Part of Murtaza Media Network.">
+<meta property="og:url" content="https://murtaza-omr.github.io/cyber-front-news/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CYBER FRONT — Cybersecurity News &amp; Intelligence">
+<meta name="twitter:description" content="Live CISA KEV + NVD vulnerability intelligence. Murtaza Media Network.">
+<meta name="theme-color" content="#0a0a0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23e1062c'/%3E%3Ccircle cx='36' cy='44' r='8' fill='white'/%3E%3Ccircle cx='64' cy='44' r='8' fill='white'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"NewsMediaOrganization","name":"CYBER FRONT","alternateName":"سايبر فرونت","url":"https://murtaza-omr.github.io/cyber-front-news/","parentOrganization":{"@type":"Organization","name":"Murtaza Media Network"},"founder":{"@type":"Person","name":"Mortada","alternateName":"المبرمج مرتضى / Programmer Mortada","url":"https://murtaza-omr.github.io/","sameAs":["https://github.com/Murtaza-omr","https://www.instagram.com/hd34","https://x.com/Mutraza_ai","https://www.youtube.com/@MortadaDailyProjects","https://t.me/mr_8200"]}},
+{"@type":"Article","headline":"Learning Defense in Public: Mortada's Cybersecurity Journey, Two Projects at a Time","datePublished":"2026-12-19","author":{"@type":"Organization","name":"Murtaza Media Network Editorial Desk"},"publisher":{"@type":"Organization","name":"Murtaza Media Network"},"mainEntityOfPage":"https://murtaza-omr.github.io/cyber-front-news/#profile","about":{"@type":"Person","name":"Mortada","alternateName":"المبرمج مرتضى / Programmer Mortada","jobTitle":"Software developer and cybersecurity student","url":"https://murtaza-omr.github.io/"}}
+]}
+</script>
+<style>
+:root{--bg:#0a0a0c;--bg2:#111116;--panel:#16161d;--panel2:#1d1d27;--line:#2a2a36;--ink:#f2f2f5;--mut:#a7a7b8;--red:#e1062c;--red2:#ff2e4d;--amber:#ffb020;--orange:#ff7a1a;--yellow:#ffd60a;--green:#2ee66b;--blue:#3aa0ff;--radius:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:var(--red2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.topbar{background:#000;border-bottom:1px solid var(--line);font-size:.82rem;color:var(--mut)}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-top:7px;padding-bottom:7px}
+.live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-inline-end:6px;animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(225,6,44,.6)}70%{box-shadow:0 0 0 9px rgba(225,6,44,0)}100%{box-shadow:0 0 0 0 rgba(225,6,44,0)}}
+header.masthead{background:radial-gradient(900px 320px at 80% -60px,rgba(225,6,44,.28),transparent 60%),linear-gradient(180deg,#14141b,#0a0a0c);border-bottom:3px solid var(--red);padding:34px 0 22px;position:relative;overflow:hidden}
+header.masthead::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.014) 3px 4px);pointer-events:none}
+.kicker{letter-spacing:.35em;font-size:.78rem;color:var(--red2);font-weight:700;text-transform:uppercase}
+h1.logo{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:900;letter-spacing:.02em;line-height:1.05;font-family:Arial Black,Arial,sans-serif}
+h1.logo span{color:var(--red)}
+.tagline{color:var(--mut);max-width:760px;margin-top:8px;font-size:1.05rem}
+.mast-row{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-end;position:relative;z-index:1}
+.lang-btn,.btn{background:var(--red);color:#fff;border:0;border-radius:999px;padding:10px 22px;font-weight:700;cursor:pointer;font-size:.95rem;transition:.2s}
+.lang-btn:hover,.btn:hover{background:var(--red2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn.small{padding:6px 14px;font-size:.85rem}
+nav.cats{position:sticky;top:0;z-index:50;background:rgba(10,10,12,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.cats .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:thin}
+.cat-btn{white-space:nowrap;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:7px 15px;cursor:pointer;font-size:.88rem;transition:.2s}
+.cat-btn:hover{border-color:var(--red)}
+.cat-btn.active{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+.ticker{background:#16060a;border-bottom:1px solid #3a0d16;overflow:hidden;white-space:nowrap;padding:8px 0;font-size:.9rem}
+.ticker-inner{display:inline-block;animation:tick 60s linear infinite}
+[dir="rtl"] .ticker-inner{animation-direction:reverse}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker b{color:var(--red2)}
+section{padding:34px 0 8px}
+h2.sec{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;border-inline-start:5px solid var(--red);padding-inline-start:14px;margin-bottom:6px}
+.sec-sub{color:var(--mut);margin-bottom:18px;max-width:860px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px}
+.stat{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:18px;position:relative;overflow:hidden;animation:rise .6s both}
+.stat::before{content:"";position:absolute;top:0;inset-inline-start:0;width:100%;height:3px;background:linear-gradient(90deg,var(--red),transparent)}
+.stat .num{font-size:2rem;font-weight:900;color:#fff}
+.stat .lbl{color:var(--mut);font-size:.86rem}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.filters{display:flex;flex-wrap:wrap;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:18px}
+.filters input[type=search],.filters select,.cms input,.cms select,.cms textarea,.news-form input{background:#0d0d12;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:10px 13px;font-size:.95rem;font-family:inherit}
+.filters input[type=search]{flex:2 1 240px}
+.filters select{flex:1 1 150px}
+.check{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:.92rem;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:9px;transition:.22s;animation:rise .5s both}
+.card:hover{transform:translateY(-4px);border-color:var(--red);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.card h3{font-size:1.06rem;line-height:1.45}
+.card p{color:var(--mut);font-size:.92rem;flex:1}
+.meta{font-size:.8rem;color:var(--mut);display:flex;flex-wrap:wrap;gap:6px 14px}
+.badges{display:flex;flex-wrap:wrap;gap:7px}
+.badge{font-size:.74rem;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:3px 11px;border:1px solid var(--line);color:var(--mut)}
+.badge.kev{background:rgba(225,6,44,.15);color:#ff8296;border-color:var(--red)}
+.badge.ransom{background:var(--red);color:#fff;border-color:var(--red)}
+.badge.crit{background:#7a0018;color:#ffb3c0;border-color:var(--red)}
+.badge.high{background:rgba(255,122,26,.16);color:#ffb27a;border-color:var(--orange)}
+.badge.med{background:rgba(255,214,10,.13);color:#ffe97a;border-color:var(--yellow)}
+.badge.low{background:rgba(46,230,107,.12);color:#8ff5b4;border-color:var(--green)}
+.badge.none{background:rgba(58,160,255,.12);color:#9ccfff;border-color:var(--blue)}
+.card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.icon-btn{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 13px;cursor:pointer;font-size:.84rem}
+.icon-btn:hover{border-color:var(--red)}
+.icon-btn.on{background:var(--red);border-color:var(--red);color:#fff}
+.state{border:1px dashed var(--line);border-radius:var(--radius);padding:30px;text-align:center;color:var(--mut);background:var(--panel)}
+.state.err{border-color:var(--red);color:#ffb3c0}
+.spinner{width:42px;height:42px;border:4px solid var(--line);border-top-color:var(--red);border-radius:50%;margin:0 auto 14px;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.more-row{text-align:center;margin:22px 0}
+.profile{background:linear-gradient(160deg,#1a0b10,var(--panel) 55%);border:1px solid #47202b;border-radius:18px;padding:clamp(20px,4vw,42px)}
+.profile h3{font-size:clamp(1.5rem,3.6vw,2.3rem);line-height:1.35;margin:10px 0}
+.byline{color:var(--mut);font-size:.9rem;margin-bottom:16px}
+.disclosure{background:rgba(255,176,32,.1);border:1px solid var(--amber);border-radius:12px;padding:14px 18px;margin:18px 0;font-size:.95rem}
+.profile p{margin-bottom:14px;color:#e6e6ee}
+.fact-links{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0}
+.fact-links a{border:1px solid var(--line);border-radius:999px;padding:6px 15px;color:var(--ink);font-size:.88rem;background:#0d0d12}
+.fact-links a:hover{border-color:var(--red);text-decoration:none}
+.cert-note{background:rgba(255,176,32,.08);border:1px solid #6b5216;border-radius:12px;padding:13px 17px;margin:14px 0 20px}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.cert-card{background:#0d0d12;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;cursor:zoom-in;transition:.22s;text-align:start;padding:0;color:var(--ink);font-family:inherit}
+.cert-card:hover{transform:translateY(-4px);border-color:var(--red)}
+.cert-card img{width:100%;height:185px;object-fit:cover;object-position:top;display:block;background:#222}
+.cert-cap{padding:13px 15px}
+.cert-cap b{display:block;font-size:.94rem;line-height:1.5}
+.cert-cap span{color:var(--mut);font-size:.85rem}
+.cert-cap em{display:block;color:var(--amber);font-size:.78rem;font-style:normal;margin-top:5px}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.person{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.avatar{width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff5c74,var(--red) 65%);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.3rem;color:#fff;margin-bottom:12px}
+.person p{color:var(--mut);font-size:.92rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.panel h3{margin-bottom:12px}
+.mini-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.mini-list li{border-bottom:1px solid var(--line);padding-bottom:9px;font-size:.93rem}
+.mini-list small{color:var(--mut);display:block}
+.news-form{display:flex;gap:9px;flex-wrap:wrap}
+.news-form input{flex:1 1 220px}
+.note{color:var(--mut);font-size:.84rem;margin-top:10px}
+.cms{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:900px){.cms{grid-template-columns:1fr}}
+.cms form{display:flex;flex-direction:column;gap:10px}
+.cms textarea{min-height:110px;resize:vertical}
+.cms-item{border:1px solid var(--line);border-radius:11px;padding:13px 15px;margin-bottom:11px;background:#0d0d12}
+.cms-item .meta{margin:5px 0}
+footer{background:#000;border-top:3px solid var(--red);margin-top:46px;padding:36px 0 26px;color:var(--mut)}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;margin-bottom:24px}
+footer h4{color:#fff;margin-bottom:11px}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:.93rem}
+footer a{color:var(--mut)}footer a:hover{color:var(--red2)}
+.credit{text-align:center;border-top:1px solid var(--line);padding-top:18px;font-size:.92rem}
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:200;display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:26px 14px}
+.modal-bg.open{display:flex}
+.modal{background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:16px;max-width:820px;width:100%;padding:clamp(20px,4vw,38px);animation:rise .35s both}
+.modal h3{font-size:1.55rem;line-height:1.4;margin:10px 0}
+.modal p{color:#e2e2ea;margin-bottom:14px}
+.modal .remed{background:rgba(46,230,107,.07);border:1px solid #1e5c38;border-radius:12px;padding:15px 18px;margin:16px 0}
+.refs{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:.9rem;word-break:break-all}
+.close-x{float:inline-end;background:transparent;border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;font-size:1.15rem;cursor:pointer}
+.share-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:300;display:none;flex-direction:column;align-items:center;justify-content:center;padding:22px;gap:14px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(1100px,96vw);max-height:80vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.7)}
+.lightbox figcaption{color:#eee;text-align:center;max-width:900px}
+#sabouna-wrap{position:fixed;bottom:20px;inset-inline-end:20px;z-index:250;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+#sabouna-ball{width:66px;height:66px;border-radius:50%;border:0;cursor:pointer;position:relative;background:radial-gradient(circle at 34% 28%,#ff8095,var(--red) 58%,#8f0420);box-shadow:0 12px 30px rgba(225,6,44,.45);animation:bob 3s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.eye{position:absolute;top:24px;width:15px;height:19px;background:#fff;border-radius:50%}
+.eye.l{inset-inline-start:15px}.eye.r{inset-inline-end:15px}
+.pupil{position:absolute;top:6px;left:4px;width:7px;height:7px;background:#14141b;border-radius:50%}
+#sabouna-panel{display:none;width:min(370px,92vw);background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+#sabouna-panel.open{display:block;animation:rise .3s both}
+#sabouna-head{padding:14px 17px;font-weight:900;border-bottom:1px solid var(--line)}
+#sabouna-head small{display:block;color:var(--mut);font-weight:400}
+#sabouna-msgs{max-height:320px;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.msg{padding:10px 14px;border-radius:14px;font-size:.92rem;max-width:88%;white-space:pre-wrap;word-break:break-word}
+.msg.bot{background:var(--panel2);align-self:flex-start}
+.msg.user{background:var(--red);color:#fff;align-self:flex-end}
+#sabouna-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+#sabouna-input{flex:1;background:#0d0d12;border:1px solid var(--line);border-radius:999px;color:var(--ink);padding:10px 15px;font-family:inherit}
+.toast{position:fixed;bottom:24px;inset-inline-start:24px;background:var(--panel2);border:1px solid var(--red);color:#fff;border-radius:12px;padding:12px 19px;z-index:400;display:none;max-width:90vw}
+.toast.show{display:block;animation:rise .3s both}
+[hidden]{display:none!important}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.stat .num{font-size:1.55rem}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+<span><span class="live-dot"></span><b data-i18n="network">MURTAZA MEDIA NETWORK</b> · <span data-i18n="defensive">Defensive &amp; analytical coverage only</span></span>
+<span id="today-line"></span>
+</div></div>
+
+<header class="masthead"><div class="wrap"><div class="mast-row">
+<div>
+<div class="kicker" data-i18n="kicker">Cybersecurity News · Intelligence · Research</div>
+<h1 class="logo">CYBER <span>FRONT</span></h1>
+<p class="tagline" data-i18n="tagline">Live exploited-vulnerability intelligence from CISA and NVD, threat analysis, and defensive security research — every item sourced, dated, and linked.</p>
+</div>
+<button class="lang-btn" id="lang-toggle" type="button">English</button>
+</div></div></header>
+
+<nav class="cats" aria-label="Categories"><div class="wrap" id="cat-nav"></div></nav>
+<div class="ticker" aria-hidden="true"><div class="ticker-inner" id="ticker"><b>CYBER FRONT</b> · CISA KEV · NVD · <span data-i18n="tickerWait">loading live vulnerability intelligence…</span></div></div>
+
+<main class="wrap">
+<section id="dashboard">
+<h2 class="sec" data-i18n="dashTitle">Threat Dashboard</h2>
+<p class="sec-sub" data-i18n="dashSub">Real indicators computed in your browser from the live CISA KEV catalog and the last 7 days of NVD CVE records. Nothing here is estimated or invented.</p>
+<div class="stats" id="stats"></div>
+</section>
+
+<section id="feed-section">
+<h2 class="sec" id="feed-title" data-i18n="feedTitle">Live Vulnerability Feed</h2>
+<p class="sec-sub" id="feed-sub" data-i18n="feedSub">Latest known-exploited vulnerabilities (CISA KEV) and newly published CVEs (NVD), newest first. Search and filter across everything loaded.</p>
+<div class="filters" role="search">
+<input type="search" id="f-search" data-i18n-ph="searchPh" placeholder="Search CVE, vendor, product, keyword…">
+<select id="f-source"><option value="all" data-i18n="srcAll">All sources</option><option value="KEV">CISA KEV</option><option value="NVD">NVD</option><option value="HN">Hacker News</option></select>
+<select id="f-severity"><option value="all" data-i18n="sevAll">All severities</option><option value="CRITICAL">CRITICAL</option><option value="HIGH">HIGH</option><option value="MEDIUM">MEDIUM</option><option value="LOW">LOW</option><option value="NONE">NONE / N/A</option></select>
+<select id="f-vendor"><option value="all" data-i18n="vendorAll">All vendors</option></select>
+<label class="check"><input type="checkbox" id="f-ransom"> <span data-i18n="ransomOnly">Ransomware-linked only</span></label>
+<button class="btn ghost small" id="f-reset" type="button" data-i18n="reset">Reset filters</button>
+</div>
+<div id="feed-status"></div>
+<div class="grid" id="feed"></div>
+<div class="more-row"><button class="btn" id="load-more" type="button" data-i18n="loadMore">Load more</button></div>
+</section>
+
+<section id="local-articles-section" hidden>
+<h2 class="sec" data-i18n="localTitle">From the CYBER FRONT Newsroom</h2>
+<p class="sec-sub" data-i18n="localSub">Articles written in the local editorial CMS below (stored in this browser only).</p>
+<div class="grid" id="local-articles"></div>
+</section>
+
+<section id="researchers">
+<h2 class="sec" data-i18n="resTitle">Security Researchers &amp; Specialists Worldwide</h2>
+<p class="sec-sub" data-i18n="resSub">Global coverage built from the live data itself: the vendor and research organizations whose products appear most in the CISA KEV catalog, and the security authors currently surfacing on Hacker News. Mortada's profile below is one profile among many.</p>
+<div id="researchers-status"></div>
+<div class="people" id="researchers-grid"></div>
+</section>
+
+<section id="certificates" id="profile">
+<h2 class="sec" data-i18n="profileSec">Researcher Profile</h2>
+<p class="sec-sub" data-i18n="profileSecSub">Owner coverage from within the network — disclosed as such, below.</p>
+<article class="profile">
+<div class="kicker" data-i18n="profileKicker">Defensive Security · Learning in Public</div>
+<h3 data-lang-block="en">Learning Defense in Public: Mortada's Cybersecurity Journey, Two Projects at a Time</h3>
+<h3 data-lang-block="ar">تعلّم الدفاع علنًا: رحلة مرتضى في الأمن السيبراني، مشروعان في كل مرة</h3>
+<div class="byline"><span data-i18n="byline">By</span> Murtaza Media Network Editorial Desk · <time datetime="2026-12-19">2026-12-19</time> · CYBER FRONT</div>
+<div class="disclosure"><b data-i18n="disclosureLbl">Disclosure:</b> CYBER FRONT is part of Murtaza Media Network, owned by Mortada. This profile is owner coverage published by his own network, not independent third-party press.</div>
+<div data-lang-block="en">
+<p>Most people study cybersecurity quietly. Mortada, an Iraqi software developer and cybersecurity student, chose the opposite route: build defensive tools in public, publish them, and let the work be inspected. Since 15 December 2026 his daily program has shipped ten real, tested projects a day to GitHub — and two of those ten, every day, are defensive cybersecurity projects: intelligence, network, and website-security tools built for analysis and protection, never for intrusion.</p>
+<p>The discipline is the story. Each project is tested before it is published, credited to «المبرمج مرتضى / Programmer Mortada», and released with a live preview anyone can open. As of 19 December 2026 his Mortada Platform lists 48 projects. Among them sits a browser-based camera radar that performs real motion detection on a phone camera — a small, honest example of his rule: real detection, or no claim at all.</p>
+<p>His largest build is Sabouna AI, a live AI assistant platform, and the same assistant now answers readers inside CYBER FRONT and on Telegram. Videos explaining each project in English appear on his YouTube channel, and project posts go out on X and Telegram. It is a learning journey conducted as a publishing schedule — defense studied by building, two projects at a time.</p>
+</div>
+<div data-lang-block="ar">
+<p>معظم الناس يدرسون الأمن السيبراني بصمت. أما مرتضى، المطوّر العراقي وطالب الأمن السيبراني، فاختار الطريق المعاكس: يبني أدوات دفاعية علنًا، ينشرها، ويترك العمل مكشوفًا للفحص. منذ 15 ديسمبر 2026 وبرنامجه اليومي ينشر عشرة مشاريع حقيقية مختبرة يوميًا على GitHub — واثنان من هذه العشرة، كل يوم، مشروعا أمن سيبراني دفاعي: أدوات استخبارات وشبكات وأمن مواقع مبنية للتحليل والحماية، لا للاختراق أبدًا.</p>
+<p>الانضباط هو القصة. كل مشروع يُختبر قبل نشره، ويُنسب إلى «المبرمج مرتضى / Programmer Mortada»، ويصدر مع معاينة حية يستطيع أي شخص فتحها. وحتى 19 ديسمبر 2026 تضم منصته 48 مشروعًا. ومن بينها رادار كاميرا يعمل في المتصفح وينفّذ كشف حركة حقيقيًا بكاميرا الهاتف — مثال صغير وصادق على قاعدته: كشف حقيقي، أو لا ادّعاء أصلًا.</p>
+<p>أكبر أعماله هو صابونة AI، منصة مساعد ذكاء اصطناعي حية، والمساعد نفسه يجيب القرّاء الآن داخل CYBER FRONT وعلى تيليغرام. ومقاطع تشرح كل مشروع بالإنجليزية تظهر على قناته في يوتيوب، ومنشورات المشاريع تخرج على X وتيليغرام. إنها رحلة تعلّم تُدار كجدول نشر — الدفاع يُدرَس بالبناء، مشروعان في كل مرة.</p>
+</div>
+<div class="fact-links">
+<a href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">GitHub — Murtaza-omr</a>
+<a href="https://sabouna-ai-production.up.railway.app" target="_blank" rel="noopener">Sabouna AI</a>
+<a href="https://murtaza-omr.github.io/" target="_blank" rel="noopener">Mortada Platform (48 projects, 2026-12-19)</a>
+<a href="https://murtaza-omr.github.io/camera-radar/" target="_blank" rel="noopener">Camera Radar</a>
+<a href="https://www.youtube.com/@MortadaDailyProjects" target="_blank" rel="noopener">YouTube @MortadaDailyProjects</a>
+<a href="https://t.me/SabounaAI_bot" target="_blank" rel="noopener">Telegram @SabounaAI_bot</a>
+<a href="https://t.me/mr_8200" target="_blank" rel="noopener">Telegram @mr_8200</a>
+<a href="https://x.com/Mutraza_ai" target="_blank" rel="noopener">X @Mutraza_ai</a>
+<a href="https://www.instagram.com/hd34" target="_blank" rel="noopener">Instagram @hd34</a>
+</div>
+<div class="share-row" id="profile-share"></div>
+
+<h3 style="margin-top:34px">شهادات مقدمة من مرتضى / Certificates as submitted by Mortada</h3>
+<div class="cert-note">هذه الوثائق مقدمة من مرتضى نفسه ولم تتحقق الشبكة منها بشكل مستقل. / These documents were submitted by Mortada himself; the network has not independently verified them.
+<span data-i18n="certScope">Shown here: the three cybersecurity-relevant documents. His other submitted documents appear in the sister publications that cover those fields.</span></div>
+<div class="cert-grid" id="cert-grid"></div>
+<p class="note"><span data-i18n="certCross">More submitted documents in sister publications:</span>
+<a href="https://murtaza-omr.github.io/dev-pulse-news/#certificates" target="_blank" rel="noopener">DEV PULSE</a> ·
+<a href="https://murtaza-omr.github.io/ai-insider-news/#certificates" target="_blank" rel="noopener">AI INSIDER</a> ·
+<a href="https://murtaza-omr.github.io/dev-industry-news/#certificates" target="_blank" rel="noopener">DEV INDUSTRY</a> ·
+<a href="https://murtaza-omr.github.io/tech-radar-news/#certificates" target="_blank" rel="noopener">TECH RADAR</a></p>
+</article>
+</section>
+
+<section id="desk">
+<h2 class="sec" data-i18n="deskTitle">Editorial Desk &amp; Sources</h2>
+<p class="sec-sub" data-i18n="deskSub">Who publishes CYBER FRONT, and where every number on this page comes from.</p>
+<div class="people">
+<div class="person"><div class="avatar">CF</div><h3>Murtaza Media Network Editorial Desk</h3><p data-i18n="desk1">The network's editorial desk compiles CYBER FRONT from primary public sources. Vulnerability items are never rewritten as invented incidents: each card carries its source, date, and original link.</p></div>
+<div class="person"><div class="avatar">KEV</div><h3>CISA Known Exploited Vulnerabilities</h3><p data-i18n="desk2">The U.S. Cybersecurity and Infrastructure Security Agency catalog of vulnerabilities known to be exploited in the wild, with required remediation actions and due dates.</p><p><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">cisa.gov/known-exploited-vulnerabilities-catalog</a></p></div>
+<div class="person"><div class="avatar">NVD</div><h3>National Vulnerability Database</h3><p data-i18n="desk3">NIST's CVE database: newly published vulnerabilities with CVSS base scores and severity ratings, plus remediation references.</p><p><a href="https://nvd.nist.gov" target="_blank" rel="noopener">nvd.nist.gov</a></p></div>
+<div class="person"><div class="avatar">HN</div><h3>Hacker News (Algolia)</h3><p data-i18n="desk4">Community security research and discussion for the non-CVE desks: zero-day research, forensics, cloud security, and more.</p><p><a href="https://news.ycombinator.com" target="_blank" rel="noopener">news.ycombinator.com</a></p></div>
+</div>
+</section>
+
+<section id="library">
+<h2 class="sec" data-i18n="libTitle">Your Library</h2>
+<p class="sec-sub" data-i18n="libSub">Bookmarks, reading history, and newsletter signup are stored locally in this browser (localStorage) — no account, no server database.</p>
+<div class="two">
+<div class="panel"><h3 data-i18n="bookmarks">Bookmarks</h3><ul class="mini-list" id="bookmark-list"></ul></div>
+<div class="panel"><h3 data-i18n="history">Reading history</h3><ul class="mini-list" id="history-list"></ul>
+<button class="icon-btn" id="history-clear" type="button" data-i18n="clearHistory">Clear history</button></div>
+</div>
+<div class="panel" style="margin-top:18px"><h3 data-i18n="newsletter">Newsletter</h3>
+<p class="note" style="margin:0 0 12px" data-i18n="newsletterNote">Local signup only: your email is saved in this browser's localStorage. No server receives it and no mail is sent from this static page.</p>
+<form class="news-form" id="newsletter-form"><input type="email" id="newsletter-email" required data-i18n-ph="emailPh" placeholder="you@example.com"><button class="btn" type="submit" data-i18n="subscribe">Subscribe (local)</button></form>
+<p class="note" id="newsletter-state"></p></div>
+</section>
+
+<section id="cms">
+<h2 class="sec" data-i18n="cmsTitle">Local Editorial CMS</h2>
+<p class="sec-sub"><b data-i18n="cmsWarn">Local newsroom tool — browser only, no server database.</b> <span data-i18n="cmsSub">Draft, edit, approve, and schedule articles; approved articles whose time has come appear in the newsroom section above. Everything lives in this browser's localStorage.</span></p>
+<div class="cms">
+<div class="panel"><h3 data-i18n="cmsNew">Write / edit article</h3>
+<form id="cms-form">
+<input type="hidden" id="cms-id">
+<input id="cms-headline" required data-i18n-ph="cmsHeadline" placeholder="Headline">
+<select id="cms-category"></select>
+<input id="cms-author" data-i18n-ph="cmsAuthor" placeholder="Author (default: Editorial Desk)">
+<textarea id="cms-body" required data-i18n-ph="cmsBody" placeholder="Article body…"></textarea>
+<label class="note"><span data-i18n="cmsSchedule">Schedule for (optional)</span><br><input type="datetime-local" id="cms-when" style="width:100%"></label>
+<select id="cms-status"><option value="draft" data-i18n="stDraft">Draft</option><option value="approved" data-i18n="stApproved">Approved</option><option value="scheduled" data-i18n="stScheduled">Scheduled</option></select>
+<button class="btn" type="submit" data-i18n="cmsSave">Save article (local)</button>
+<button class="btn ghost" type="button" id="cms-clear" data-i18n="cmsClear">Clear form</button>
+</form></div>
+<div class="panel"><h3 data-i18n="cmsList">Newsroom queue</h3><div id="cms-list"></div></div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div class="foot-grid">
+<div><h4>CYBER FRONT</h4><ul>
+<li data-i18n="footAbout">Cybersecurity news &amp; intelligence, part of Murtaza Media Network. Defensive and analytical coverage only.</li>
+<li><a href="https://murtaza-omr.github.io/" target="_blank" rel="noopener">Mortada Platform</a></li>
+<li><a href="https://sabouna-ai-production.up.railway.app" target="_blank" rel="noopener">Sabouna AI</a></li>
+</ul></div>
+<div><h4 data-i18n="sisters">Sister publications</h4><ul>
+<li><a href="https://murtaza-omr.github.io/dev-pulse-news/" target="_blank" rel="noopener">DEV PULSE</a></li>
+<li><a href="https://murtaza-omr.github.io/cyber-front-news/" target="_blank" rel="noopener">CYBER FRONT</a></li>
+<li><a href="https://murtaza-omr.github.io/ai-insider-news/" target="_blank" rel="noopener">AI INSIDER</a></li>
+<li><a href="https://murtaza-omr.github.io/dev-industry-news/" target="_blank" rel="noopener">DEV INDUSTRY</a></li>
+<li><a href="https://murtaza-omr.github.io/tech-radar-news/" target="_blank" rel="noopener">TECH RADAR</a></li>
+</ul></div>
+<div><h4 data-i18n="sources">Sources</h4><ul>
+<li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA KEV Catalog</a></li>
+<li><a href="https://nvd.nist.gov" target="_blank" rel="noopener">NVD (NIST)</a></li>
+<li><a href="https://news.ycombinator.com" target="_blank" rel="noopener">Hacker News</a></li>
+</ul></div>
+<div><h4 data-i18n="contact">Contact</h4><ul>
+<li><a href="https://www.instagram.com/hd34" target="_blank" rel="noopener">Instagram @hd34</a></li>
+<li><a href="tel:+17633422732">+17633422732</a></li>
+<li><a href="tel:+447576061496">+447576061496</a></li>
+<li><a href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">GitHub Murtaza-omr</a></li>
+<li><a href="https://x.com/Mutraza_ai" target="_blank" rel="noopener">X @Mutraza_ai</a></li>
+<li><a href="https://t.me/mr_8200" target="_blank" rel="noopener">Telegram @mr_8200</a></li>
+</ul></div>
+</div>
+<div class="credit">© 2026 CYBER FRONT · MURTAZA MEDIA NETWORK · <span data-i18n="credit">By</span> المبرمج مرتضى / Programmer Mortada</div>
+</div></footer>
+
+<div class="modal-bg" id="reader-bg" role="dialog" aria-modal="true"><div class="modal" id="reader"></div></div>
+<figure class="lightbox" id="lightbox"><img id="lightbox-img" alt=""><figcaption id="lightbox-cap"></figcaption><button class="btn" id="lightbox-close" type="button" data-i18n="close">Close</button></figure>
+
+<div id="sabouna-wrap">
+<div id="sabouna-panel">
+<div id="sabouna-head">Sabouna AI — صابونة<small data-i18n="sabSub">CYBER FRONT assistant · by المبرمج مرتضى / Programmer Mortada</small></div>
+<div id="sabouna-msgs"></div>
+<form id="sabouna-form"><input id="sabouna-input" data-i18n-ph="sabPh" placeholder="Ask about a CVE, severity, remediation…" autocomplete="off"><button class="btn small" type="submit" data-i18n="send">Send</button></form>
+</div>
+<button id="sabouna-ball" type="button" aria-label="Sabouna AI assistant"><span class="eye l"><span class="pupil"></span></span><span class="eye r"><span class="pupil"></span></span></button>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{const v=localStorage.getItem("cf_"+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem("cf_"+k,JSON.stringify(v))}catch(e){}}};
+
+const CATS=[
+{id:"cve",ar:"ثغرات CVE",en:"CVE Vulnerabilities",q:null},
+{id:"zero-day",ar:"أبحاث Zero-Day",en:"Zero-Day Research",q:"zero-day vulnerability research"},
+{id:"ethical",ar:"الاختراق الأخلاقي",en:"Ethical Hacking",q:"ethical hacking security"},
+{id:"pentest",ar:"اختبار الاختراق",en:"Penetration Testing",q:"penetration testing red team"},
+{id:"network",ar:"أمن الشبكات",en:"Network Security",q:"network security firewall"},
+{id:"malware",ar:"تحليل البرمجيات الخبيثة",en:"Malware Analysis",q:"malware analysis ransomware"},
+{id:"forensics",ar:"الأدلة الجنائية الرقمية",en:"Digital Forensics",q:"digital forensics incident response"},
+{id:"cloud",ar:"أمن السحابة",en:"Cloud Security",q:"cloud security AWS Azure"},
+{id:"threat-intel",ar:"استخبارات التهديدات",en:"Threat Intelligence",q:"threat intelligence APT"},
+{id:"research",ar:"أبحاث الأمن",en:"Security Research",q:"security research vulnerability disclosure"}];
+
+const I18N={
+ar:{network:"شبكة مرتضى الإعلامية",defensive:"تغطية دفاعية وتحليلية فقط",kicker:"أخبار الأمن السيبراني · استخبارات · أبحاث",tagline:"استخبارات حية عن الثغرات المستغَلّة من CISA وNVD، وتحليل تهديدات، وأبحاث أمن دفاعي — كل مادة موثّقة بالمصدر والتاريخ والرابط.",tickerWait:"جارٍ تحميل استخبارات الثغرات الحية…",dashTitle:"لوحة التهديدات",dashSub:"مؤشرات حقيقية تُحسب في متصفحك من كتالوج CISA KEV الحي وسجلات NVD لآخر 7 أيام. لا شيء هنا تقديري أو مختلق.",feedTitle:"موجز الثغرات الحي",feedSub:"أحدث الثغرات المعروفة الاستغلال (CISA KEV) والثغرات المنشورة حديثًا (NVD)، الأحدث أولًا. ابحث وصفِّ عبر كل ما تم تحميله.",searchPh:"ابحث عن CVE أو مورّد أو منتج أو كلمة…",srcAll:"كل المصادر",sevAll:"كل الخطورة",vendorAll:"كل المورّدين",ransomOnly:"المرتبطة ببرامج الفدية فقط",reset:"إعادة تعيين",loadMore:"تحميل المزيد",localTitle:"من غرفة أخبار CYBER FRONT",localSub:"مقالات مكتوبة في نظام التحرير المحلي أدناه (محفوظة في هذا المتصفح فقط).",resTitle:"باحثون ومتخصصون حول العالم",resSub:"تغطية عالمية مبنية من البيانات الحية نفسها: منظمات المورّدين والبحث الأكثر ظهورًا في كتالوج CISA KEV، ومؤلفو الأمن الظاهرون حاليًا على Hacker News. ملف مرتضى أدناه ملف واحد بين كثيرين.",profileSec:"ملف باحث",profileSecSub:"تغطية مالك من داخل الشبكة — مُفصح عنها كما هي أدناه.",profileKicker:"أمن دفاعي · تعلّم علني",byline:"بقلم",disclosureLbl:"إفصاح:",certScope:"المعروض هنا: الوثائق الثلاث ذات الصلة بالأمن السيبراني. وثائقه المقدمة الأخرى تظهر في المنشورات الشقيقة التي تغطي تلك المجالات.",certCross:"وثائق مقدمة أخرى في المنشورات الشقيقة:",deskTitle:"هيئة التحرير والمصادر",deskSub:"من ينشر CYBER FRONT، ومن أين يأتي كل رقم في هذه الصفحة.",desk1:"تجمع هيئة تحرير الشبكة CYBER FRONT من مصادر عامة أولية. مواد الثغرات لا تُعاد صياغتها كحوادث مختلقة: كل بطاقة تحمل مصدرها وتاريخها ورابطها الأصلي.",desk2:"كتالوج وكالة الأمن السيبراني وأمن البنية التحتية الأمريكية للثغرات المعروفة الاستغلال فعليًا، مع إجراءات المعالجة المطلوبة ومواعيدها.",desk3:"قاعدة بيانات الثغرات الوطنية التابعة لـ NIST: ثغرات منشورة حديثًا مع درجات CVSS وتصنيفات الخطورة ومراجع المعالجة.",desk4:"أبحاث ونقاشات مجتمع الأمن لمكاتب غير CVE: أبحاث zero-day والأدلة الجنائية وأمن السحابة وغيرها.",libTitle:"مكتبتك",libSub:"العلامات وسجل القراءة والاشتراك بالنشرة تُحفظ محليًا في هذا المتصفح (localStorage) — بلا حساب وبلا قاعدة بيانات خادم.",bookmarks:"العلامات المرجعية",history:"سجل القراءة",clearHistory:"مسح السجل",newsletter:"النشرة البريدية",newsletterNote:"اشتراك محلي فقط: بريدك يُحفظ في localStorage هذا المتصفح. لا خادم يستلمه ولا بريد يُرسل من هذه الصفحة الثابتة.",emailPh:"you@example.com",subscribe:"اشترك (محليًا)",cmsTitle:"نظام تحرير محلي",cmsWarn:"أداة غرفة أخبار محلية — متصفح فقط، بلا قاعدة بيانات خادم.",cmsSub:"اكتب وحرّر واعتمد وجدوِل المقالات؛ المقالات المعتمدة التي حان وقتها تظهر في قسم غرفة الأخبار أعلاه. كل شيء يعيش في localStorage هذا المتصفح.",cmsNew:"كتابة / تحرير مقال",cmsHeadline:"العنوان",cmsAuthor:"المؤلف (الافتراضي: هيئة التحرير)",cmsBody:"نص المقال…",cmsSchedule:"جدولة لـ (اختياري)",stDraft:"مسودة",stApproved:"معتمد",stScheduled:"مجدول",cmsSave:"حفظ المقال (محليًا)",cmsClear:"مسح النموذج",cmsList:"قائمة غرفة الأخبار",footAbout:"أخبار واستخبارات الأمن السيبراني، جزء من شبكة مرتضى الإعلامية. تغطية دفاعية وتحليلية فقط.",sisters:"المنشورات الشقيقة",sources:"المصادر",contact:"تواصل",credit:"بقلم",close:"إغلاق",sabSub:"مساعد CYBER FRONT · المبرمج مرتضى / Programmer Mortada",sabPh:"اسأل عن CVE أو خطورة أو معالجة…",send:"إرسال",
+loading:"جارٍ التحميل من المصدر الحي…",unavailable:"المصدر غير متاح حاليًا. لم نعرض أي مواد بديلة مختلقة.",retry:"إعادة المحاولة",noResults:"لا نتائج مطابقة للفلاتر الحالية في البيانات المحمّلة.",read:"اقرأ التقرير",source:"المصدر",date:"التاريخ",due:"موعد المعالجة",ransomBadge:"استُخدمت في حملات فدية",kevBadge:"مستغَلّة فعليًا (KEV)",bookmark:"حفظ",bookmarked:"محفوظة",share:"مشاركة",copyLink:"نسخ الرابط",copied:"تم نسخ الرابط",remediation:"المعالجة والإصلاح",refs:"مراجع",original:"المصدر الأصلي",results:"نتيجة",statKev:"إجمالي ثغرات KEV المستغَلّة",stat7:"أُضيفت لآخر 7 أيام",stat30:"أُضيفت لآخر 30 يومًا",statRansom:"مرتبطة ببرامج الفدية",statCrit:"NVD حرجة (7 أيام)",statHigh:"NVD عالية (7 أيام)",statAvg:"متوسط CVSS (NVD)",statVendors:"مورّدون في KEV",emptyList:"لا شيء بعد — احفظ أو اقرأ مادة وستظهر هنا.",subscribed:"محفوظ محليًا في هذا المتصفح:",cmsEmpty:"لا مقالات بعد. اكتب أول مقال في النموذج.",edit:"تحرير",approve:"اعتماد",del:"حذف",saved:"تم الحفظ محليًا.",hnFeed:"من Hacker News — مصدر وتاريخ ورابط لكل مادة.",resVendor:"منظمة مورّد/بحث في كتالوج KEV",resKevCount:"ثغرة مستغَلّة في الكتالوج",resRansom:"منها مرتبطة بالفدية",resLatest:"الأحدث",resAuthor:"مؤلف أمن على Hacker News",resStories:"قصة أمنية حديثة",resLoading:"جارٍ بناء تغطية الباحثين من البيانات الحية…",certSubmitted:"وثيقة مقدمة — غير موثّقة بشكل مستقل",sabHello:"أهلًا! أنا صابونة AI، مساعد CYBER FRONT. اسألني عن الثغرات الحرجة، أو الفدية، أو ملف مرتضى، أو كيفية المعالجة.",sabFail:"مساعد صابونة غير متاح حاليًا من الخادم، لكن أستطيع الإجابة محليًا عن بيانات الصفحة: جرّب «كم ثغرة حرجة؟» أو «من مرتضى؟»"},
+en:{network:"MURTAZA MEDIA NETWORK",defensive:"Defensive & analytical coverage only",kicker:"Cybersecurity News · Intelligence · Research",tagline:"Live exploited-vulnerability intelligence from CISA and NVD, threat analysis, and defensive security research — every item sourced, dated, and linked.",tickerWait:"loading live vulnerability intelligence…",dashTitle:"Threat Dashboard",dashSub:"Real indicators computed in your browser from the live CISA KEV catalog and the last 7 days of NVD CVE records. Nothing here is estimated or invented.",feedTitle:"Live Vulnerability Feed",feedSub:"Latest known-exploited vulnerabilities (CISA KEV) and newly published CVEs (NVD), newest first. Search and filter across everything loaded.",searchPh:"Search CVE, vendor, product, keyword…",srcAll:"All sources",sevAll:"All severities",vendorAll:"All vendors",ransomOnly:"Ransomware-linked only",reset:"Reset filters",loadMore:"Load more",localTitle:"From the CYBER FRONT Newsroom",localSub:"Articles written in the local editorial CMS below (stored in this browser only).",resTitle:"Security Researchers & Specialists Worldwide",resSub:"Global coverage built from the live data itself: the vendor and research organizations whose products appear most in the CISA KEV catalog, and the security authors currently surfacing on Hacker News. Mortada's profile below is one profile among many.",profileSec:"Researcher Profile",profileSecSub:"Owner coverage from within the network — disclosed as such, below.",profileKicker:"Defensive Security · Learning in Public",byline:"By",disclosureLbl:"Disclosure:",certScope:"Shown here: the three cybersecurity-relevant documents. His other submitted documents appear in the sister publications that cover those fields.",certCross:"More submitted documents in sister publications:",deskTitle:"Editorial Desk & Sources",deskSub:"Who publishes CYBER FRONT, and where every number on this page comes from.",desk1:"The network's editorial desk compiles CYBER FRONT from primary public sources. Vulnerability items are never rewritten as invented incidents: each card carries its source, date, and original link.",desk2:"The U.S. Cybersecurity and Infrastructure Security Agency catalog of vulnerabilities known to be exploited in the wild, with required remediation actions and due dates.",desk3:"NIST's CVE database: newly published vulnerabilities with CVSS base scores and severity ratings, plus remediation references.",desk4:"Community security research and discussion for the non-CVE desks: zero-day research, forensics, cloud security, and more.",libTitle:"Your Library",libSub:"Bookmarks, reading history, and newsletter signup are stored locally in this browser (localStorage) — no account, no server database.",bookmarks:"Bookmarks",history:"Reading history",clearHistory:"Clear history",newsletter:"Newsletter",newsletterNote:"Local signup only: your email is saved in this browser's localStorage. No server receives it and no mail is sent from this static page.",emailPh:"you@example.com",subscribe:"Subscribe (local)",cmsTitle:"Local Editorial CMS",cmsWarn:"Local newsroom tool — browser only, no server database.",cmsSub:"Draft, edit, approve, and schedule articles; approved articles whose time has come appear in the newsroom section above. Everything lives in this browser's localStorage.",cmsNew:"Write / edit article",cmsHeadline:"Headline",cmsAuthor:"Author (default: Editorial Desk)",cmsBody:"Article body…",cmsSchedule:"Schedule for (optional)",stDraft:"Draft",stApproved:"Approved",stScheduled:"Scheduled",cmsSave:"Save article (local)",cmsClear:"Clear form",cmsList:"Newsroom queue",footAbout:"Cybersecurity news & intelligence, part of Murtaza Media Network. Defensive and analytical coverage only.",sisters:"Sister publications",sources:"Sources",contact:"Contact",credit:"By",close:"Close",sabSub:"CYBER FRONT assistant · by المبرمج مرتضى / Programmer Mortada",sabPh:"Ask about a CVE, severity, remediation…",send:"Send",
+loading:"Loading from the live source…",unavailable:"This source is currently unavailable. No substitute items were invented.",retry:"Retry",noResults:"No results match the current filters in the loaded data.",read:"Read report",source:"Source",date:"Date",due:"Remediation due",ransomBadge:"Used in ransomware campaigns",kevBadge:"Known exploited (KEV)",bookmark:"Bookmark",bookmarked:"Bookmarked",share:"Share",copyLink:"Copy link",copied:"Link copied",remediation:"Remediation",refs:"References",original:"Original source",results:"results",statKev:"Total KEV exploited vulns",stat7:"Added in last 7 days",stat30:"Added in last 30 days",statRansom:"Ransomware-linked",statCrit:"NVD critical (7 days)",statHigh:"NVD high (7 days)",statAvg:"Average CVSS (NVD)",statVendors:"Vendors in KEV",emptyList:"Nothing yet — bookmark or read an item and it will appear here.",subscribed:"Saved locally in this browser:",cmsEmpty:"No articles yet. Write the first one in the form.",edit:"Edit",approve:"Approve",del:"Delete",saved:"Saved locally.",hnFeed:"From Hacker News — source, date, and link on every item.",resVendor:"Vendor/research org in the KEV catalog",resKevCount:"exploited vulns in catalog",resRansom:"ransomware-linked",resLatest:"Latest",resAuthor:"Security author on Hacker News",resStories:"recent security stories",resLoading:"Building researcher coverage from live data…",certSubmitted:"Submitted document — not independently verified",sabHello:"Hello! I am Sabouna AI, the CYBER FRONT assistant. Ask me about critical vulnerabilities, ransomware, Mortada's profile, or remediation.",sabFail:"The Sabouna server assistant is currently unavailable, but I can answer locally from this page's data: try “how many critical?” or “who is Mortada?”"}};
+let lang=store.get("lang","ar");
+const t=k=>(I18N[lang]&&I18N[lang][k])||I18N.en[k]||k;
+
+const CERTS=[
+{img:"assets/cert-01.jpg",title:"Google Cybersecurity Professional Certificate (Coursera)",date:"Sep 30, 2026"},
+{img:"assets/cert-02.jpg",title:"OffSec OSWE (OffSec Web Expert)",date:"March 29, 2026"},
+{img:"assets/cert-03.jpg",title:"Zero-Point Security, Red Team Operator",date:"29 June 2026"}];
+
+let kevItems=[],nvdItems=[],hnCache={},hnAuthors=[],currentCat="cve",shown=24,sourceErrors={},firstLoadDone=false;
+const allVuln=()=>[...kevItems,...nvdItems].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+
+function toast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2600)}
+async function fetchJSON(url,ms){const c=new AbortController();const id=setTimeout(()=>c.abort(),ms||25000);try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw new Error("HTTP "+r.status);return await r.json()}finally{clearTimeout(id)}}
+const iso=d=>d.toISOString().slice(0,19)+".000";
+
+async function loadKEV(){
+ const data=await fetchJSON("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",30000);
+ kevItems=(data.vulnerabilities||[]).map(v=>({id:"kev-"+v.cveID,source:"KEV",sourceName:"CISA KEV",title:v.cveID+" — "+(v.vulnerabilityName||""),desc:v.shortDescription||"",date:v.dateAdded||"",url:"https://nvd.nist.gov/vuln/detail/"+encodeURIComponent(v.cveID),vendor:v.vendorProject||"",product:v.product||"",severity:"NONE",score:null,ransom:/^known$/i.test(v.knownRansomwareCampaignUse||""),requiredAction:v.requiredAction||"",due:v.dueDate||"",refs:(v.notes||"").split(";").map(s=>s.trim()).filter(s=>/^https?:\/\//.test(s)),author:"CISA"}));
+}
+async function loadNVD(){
+ const end=new Date(),start=new Date(Date.now()-7*864e5);
+ const url="https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=30&pubStartDate="+iso(start)+"&pubEndDate="+iso(end);
+ const data=await fetchJSON(url,30000);
+ nvdItems=(data.vulnerabilities||[]).map(x=>{const c=x.cve||{};const m=c.metrics||{};const pick=a=>(a&&a[0]&&a[0].cvssData)||null;const cv=pick(m.cvssMetricV31)||pick(m.cvssMetricV30)||pick(m.cvssMetricV2)||{};
+  const desc=((c.descriptions||[]).find(d=>d.lang==="en")||{}).value||"";
+  return{id:"nvd-"+c.id,source:"NVD",sourceName:"NVD (NIST)",title:c.id,desc:desc,date:(c.published||"").slice(0,10),url:"https://nvd.nist.gov/vuln/detail/"+encodeURIComponent(c.id||""),vendor:"",product:"",severity:(cv.baseSeverity||"NONE").toUpperCase(),score:(typeof cv.baseScore==="number"?cv.baseScore:null),ransom:false,requiredAction:"",due:"",refs:((c.references||[]).map(r=>r.url).filter(Boolean).slice(0,8)),author:"NVD"}});
+}
+async function loadHN(cat){
+ if(hnCache[cat.id])return hnCache[cat.id];
+ const url="https://hn.algolia.com/api/v1/search?query="+encodeURIComponent(cat.q)+"&tags=story&hitsPerPage=30";
+ const data=await fetchJSON(url,20000);
+ const items=(data.hits||[]).filter(h=>h.title).map(h=>({id:"hn-"+h.objectID,source:"HN",sourceName:"Hacker News",title:h.title,desc:h.story_text?String(h.story_text).replace(/<[^>]+>/g," ").slice(0,280):"",date:(h.created_at||"").slice(0,10),url:h.url||("https://news.ycombinator.com/item?id="+h.objectID),vendor:"",product:"",severity:"NONE",score:null,ransom:false,requiredAction:"",due:"",refs:["https://news.ycombinator.com/item?id="+h.objectID],author:h.author||"HN"}));
+ hnCache[cat.id]=items;return items;
+}
+async function loadResearchersHN(){
+ const data=await fetchJSON("https://hn.algolia.com/api/v1/search?query="+encodeURIComponent("cybersecurity vulnerability")+"&tags=story&hitsPerPage=50",20000);
+ const by={};(data.hits||[]).forEach(h=>{if(!h.author)return;by[h.author]=by[h.author]||{author:h.author,count:0,latest:"",title:"",url:""};by[h.author].count++;if((h.created_at||"")>by[h.author].latest){by[h.author].latest=(h.created_at||"").slice(0,10);by[h.author].title=h.title||"";by[h.author].url=h.url||("https://news.ycombinator.com/item?id="+h.objectID)}});
+ hnAuthors=Object.values(by).sort((a,b)=>b.count-a.count).slice(0,4);
+}
+
+function sevBadge(it){
+ let h="";
+ if(it.source==="KEV")h+='<span class="badge kev">'+esc(t("kevBadge"))+"</span>";
+ if(it.ransom)h+='<span class="badge ransom">'+esc(t("ransomBadge"))+"</span>";
+ if(it.source==="NVD"){const cls=it.severity==="CRITICAL"?"crit":it.severity==="HIGH"?"high":it.severity==="MEDIUM"?"med":it.severity==="LOW"?"low":"none";
+  h+='<span class="badge '+cls+'">'+esc(it.severity)+(it.score!=null?" · CVSS "+it.score.toFixed(1):"")+"</span>"}
+ if(it.vendor)h+='<span class="badge">'+esc(it.vendor)+(it.product?" · "+esc(it.product):"")+"</span>";
+ return h;
+}
+function shareLinks(title,url){
+ const u=encodeURIComponent(url),tx=encodeURIComponent(title+" — CYBER FRONT");
+ return '<a class="icon-btn" target="_blank" rel="noopener" href="https://x.com/intent/post?text='+tx+"&url="+u+'">X</a>'
+ +'<a class="icon-btn" target="_blank" rel="noopener" href="https://t.me/share/url?url='+u+"&text="+tx+'">Telegram</a>'
+ +'<a class="icon-btn" target="_blank" rel="noopener" href="https://wa.me/?text='+tx+"%20"+u+'">WhatsApp</a>'
+ +'<button class="icon-btn" type="button" data-copy="'+esc(url)+'">'+esc(t("copyLink"))+"</button>";
+}
+function cardHTML(it){
+ const bm=store.get("bookmarks",[]).some(b=>b.id===it.id);
+ return '<article class="card"><div class="badges">'+sevBadge(it)+'</div><h3>'+esc(it.title)+"</h3><p>"+esc((it.desc||"").slice(0,260))+"</p>"
+ +'<div class="meta"><span>'+esc(t("source"))+": "+esc(it.sourceName)+"</span><span>"+esc(t("date"))+": "+esc(it.date||"—")+"</span>"
+ +(it.due?"<span>"+esc(t("due"))+": "+esc(it.due)+"</span>":"")+(it.author?"<span>"+esc(it.author)+"</span>":"")+"</div>"
+ +'<div class="card-actions"><button class="icon-btn" type="button" data-read="'+esc(it.id)+'">'+esc(t("read"))+"</button>"
+ +'<button class="icon-btn'+(bm?" on":"")+'" type="button" data-bookmark="'+esc(it.id)+'">'+esc(bm?t("bookmarked"):t("bookmark"))+"</button>"
+ +'<a class="icon-btn" target="_blank" rel="noopener" href="'+esc(it.url)+'">'+esc(t("original"))+" ↗</a></div></article>";
+}
+function currentItems(){
+ if(currentCat==="cve")return allVuln();
+ const cat=CATS.find(c=>c.id===currentCat);return (cat&&hnCache[cat.id])||[];
+}
+function filtered(){
+ const q=$("#f-search").value.trim().toLowerCase(),src=$("#f-source").value,sev=$("#f-severity").value,ven=$("#f-vendor").value,ran=$("#f-ransom").checked;
+ return currentItems().filter(it=>{
+  if(src!=="all"&&it.source!==src)return false;
+  if(sev!=="all"&&it.severity!==sev)return false;
+  if(ven!=="all"&&it.vendor!==ven)return false;
+  if(ran&&!it.ransom)return false;
+  if(q&&!(it.title+" "+it.desc+" "+it.vendor+" "+it.product+" "+it.author).toLowerCase().includes(q))return false;
+  return true});
+}
+function renderFeed(){
+ const items=filtered(),feed=$("#feed");
+ const errs=Object.keys(sourceErrors);
+ $("#feed-status").innerHTML=errs.map(k=>'<div class="state err" style="margin-bottom:14px"><b>'+esc(k)+"</b> — "+esc(t("unavailable"))+' <button class="btn small" type="button" data-retry="1">'+esc(t("retry"))+"</button></div>").join("");
+ if(!items.length&&!errs.length){feed.innerHTML='<div class="state">'+esc(t("noResults"))+"</div>"}
+ else feed.innerHTML=items.slice(0,shown).map(cardHTML).join("");
+ $("#load-more").style.display=items.length>shown?"":"none";
+ if(items.length)$("#feed-status").innerHTML+='<p class="note">'+items.length+" "+esc(t("results"))+"</p>";
+}
+function renderStats(){
+ const now=Date.now(),d7=now-7*864e5,d30=now-30*864e5;
+ const inWin=(it,from)=>{const ts=Date.parse(it.date);return !isNaN(ts)&&ts>=from};
+ const scores=nvdItems.map(i=>i.score).filter(s=>s!=null);
+ const avg=scores.length?(scores.reduce((a,b)=>a+b,0)/scores.length).toFixed(1):"—";
+ const vendors=new Set(kevItems.map(i=>i.vendor).filter(Boolean)).size;
+ const rows=[[kevItems.length||"—",t("statKev")],[kevItems.filter(i=>inWin(i,d7)).length,t("stat7")],[kevItems.filter(i=>inWin(i,d30)).length,t("stat30")],[kevItems.filter(i=>i.ransom).length,t("statRansom")],[nvdItems.filter(i=>i.severity==="CRITICAL").length,t("statCrit")],[nvdItems.filter(i=>i.severity==="HIGH").length,t("statHigh")],[avg,t("statAvg")],[vendors||"—",t("statVendors")]];
+ $("#stats").innerHTML=rows.map(r=>'<div class="stat"><div class="num">'+esc(r[0])+'</div><div class="lbl">'+esc(r[1])+"</div></div>").join("");
+}
+function renderTicker(){
+ const latest=[...kevItems].sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,10);
+ if(!latest.length)return;
+ const txt=latest.map(i=>"<b>"+esc(i.title.split(" — ")[0])+"</b> "+esc(i.vendor)+" · "+esc(i.date)).join(" &nbsp;◆&nbsp; ");
+ $("#ticker").innerHTML=txt+" &nbsp;◆&nbsp; "+txt;
+}
+function renderResearchers(){
+ const grid=$("#researchers-grid");
+ if(!kevItems.length&&!hnAuthors.length){if(!firstLoadDone){$("#researchers-status").innerHTML='<div class="state"><div class="spinner"></div>'+esc(t("resLoading"))+"</div>";grid.innerHTML="";return}$("#researchers-status").innerHTML='<div class="state err">'+esc(t("unavailable"))+' <button class="btn small" type="button" data-retry="1">'+esc(t("retry"))+"</button></div>";grid.innerHTML="";return}
+ $("#researchers-status").innerHTML="";
+ const by={};kevItems.forEach(i=>{if(!i.vendor)return;by[i.vendor]=by[i.vendor]||{vendor:i.vendor,count:0,ransom:0,latest:"",title:"",url:""};const o=by[i.vendor];o.count++;if(i.ransom)o.ransom++;if(i.date>o.latest){o.latest=i.date;o.title=i.title;o.url=i.url}});
+ const top=Object.values(by).sort((a,b)=>b.count-a.count).slice(0,6);
+ let h=top.map(o=>'<div class="person"><div class="avatar">'+esc(o.vendor.slice(0,2).toUpperCase())+"</div><h3>"+esc(o.vendor)+"</h3><p>"+esc(t("resVendor"))+"</p><p><b>"+o.count+"</b> "+esc(t("resKevCount"))+" · <b>"+o.ransom+"</b> "+esc(t("resRansom"))+"</p><p>"+esc(t("resLatest"))+": "+esc(o.latest)+'</p><p><a target="_blank" rel="noopener" href="'+esc(o.url)+'">'+esc(o.title)+"</a></p><p class=\"note\">"+esc(t("source"))+": CISA KEV</p></div>").join("");
+ h+=hnAuthors.map(a=>'<div class="person"><div class="avatar">'+esc(a.author.slice(0,2).toUpperCase())+"</div><h3>"+esc(a.author)+"</h3><p>"+esc(t("resAuthor"))+"</p><p><b>"+a.count+"</b> "+esc(t("resStories"))+"</p><p>"+esc(t("resLatest"))+": "+esc(a.latest)+'</p><p><a target="_blank" rel="noopener" href="'+esc(a.url)+'">'+esc(a.title)+"</a></p><p class=\"note\">"+esc(t("source"))+": Hacker News</p></div>").join("");
+ grid.innerHTML=h;
+}
+function populateVendors(){
+ const sel=$("#f-vendor"),cur=sel.value;
+ const counts={};kevItems.forEach(i=>{if(i.vendor)counts[i.vendor]=(counts[i.vendor]||0)+1});
+ const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,60).map(e=>e[0]);
+ sel.innerHTML='<option value="all">'+esc(t("vendorAll"))+"</option>"+top.map(v=>'<option value="'+esc(v)+'">'+esc(v)+" ("+counts[v]+")</option>").join("");
+ sel.value=[...sel.options].some(o=>o.value===cur)?cur:"all";
+}
+function findItem(id){return [...allVuln(),...Object.values(hnCache).flat()].find(i=>i.id===id)}
+function openReader(it){
+ if(!it)return;
+ const hist=store.get("history",[]).filter(h=>h.id!==it.id);hist.unshift({id:it.id,title:it.title,url:it.url,date:it.date,source:it.sourceName,at:new Date().toISOString()});store.set("history",hist.slice(0,40));renderLibrary();
+ const remed=it.requiredAction?'<div class="remed"><h4>'+esc(t("remediation"))+" (CISA)</h4><p>"+esc(it.requiredAction)+"</p>"+(it.due?"<p>"+esc(t("due"))+": <b>"+esc(it.due)+"</b></p>":"")+"</div>"
+  :(it.refs&&it.refs.length?'<div class="remed"><h4>'+esc(t("remediation"))+" / "+esc(t("refs"))+'</h4><ul class="refs">'+it.refs.map(r=>'<li><a target="_blank" rel="noopener" href="'+esc(r)+'">'+esc(r)+"</a></li>").join("")+"</ul></div>":"");
+ const refs=(it.requiredAction&&it.refs&&it.refs.length)?'<h4>'+esc(t("refs"))+'</h4><ul class="refs">'+it.refs.map(r=>'<li><a target="_blank" rel="noopener" href="'+esc(r)+'">'+esc(r)+"</a></li>").join("")+"</ul>":"";
+ $("#reader").innerHTML='<button class="close-x" type="button" id="reader-close" aria-label="Close">×</button><div class="badges">'+sevBadge(it)+"</div><h3>"+esc(it.title)+'</h3><div class="meta"><span>'+esc(t("source"))+": "+esc(it.sourceName)+"</span><span>"+esc(t("date"))+": "+esc(it.date||"—")+"</span>"+(it.author?"<span>"+esc(it.author)+"</span>":"")+"</div><p>"+esc(it.desc||"")+"</p>"+remed+refs
+ +'<p><a target="_blank" rel="noopener" href="'+esc(it.url)+'">'+esc(t("original"))+" ↗</a></p>"
+ +'<div class="share-row"><b>'+esc(t("share"))+":</b>"+shareLinks(it.title,it.url)+"</div>";
+ $("#reader-bg").classList.add("open");
+ $("#reader-close").onclick=()=>$("#reader-bg").classList.remove("open");
+}
+function renderLibrary(){
+ const bm=store.get("bookmarks",[]),hist=store.get("history",[]);
+ $("#bookmark-list").innerHTML=bm.length?bm.map(b=>'<li><a target="_blank" rel="noopener" href="'+esc(b.url)+'">'+esc(b.title)+"</a><small>"+esc(b.source||"")+" · "+esc(b.date||"")+"</small></li>").join(""):'<li>'+esc(t("emptyList"))+"</li>";
+ $("#history-list").innerHTML=hist.length?hist.map(b=>'<li><a target="_blank" rel="noopener" href="'+esc(b.url)+'">'+esc(b.title)+"</a><small>"+esc(b.source||"")+" · "+esc(b.date||"")+"</small></li>").join(""):'<li>'+esc(t("emptyList"))+"</li>";
+ const email=store.get("newsletter","");
+ $("#newsletter-state").textContent=email?t("subscribed")+" "+email:"";
+}
+function renderCerts(){
+ $("#cert-grid").innerHTML=CERTS.map((c,i)=>'<button class="cert-card" type="button" data-cert="'+i+'"><img src="'+esc(c.img)+'" alt="'+esc(c.title)+'" loading="lazy"><span class="cert-cap"><b>'+esc(c.title)+"</b><span>"+esc(c.date)+"</span><em>"+esc(t("certSubmitted"))+"</em></span></button>").join("");
+}
+/* CMS */
+function cmsArticles(){return store.get("cms",[])}
+function renderCMS(){
+ const list=cmsArticles();
+ $("#cms-list").innerHTML=list.length?list.map(a=>'<div class="cms-item"><b>'+esc(a.headline)+'</b><div class="meta"><span>'+esc(a.category)+"</span><span>"+esc(a.status)+"</span><span>"+esc(a.author||"")+"</span>"+(a.when?"<span>"+esc(a.when.replace("T"," "))+"</span>":"")+'</div><div class="card-actions"><button class="icon-btn" type="button" data-cms-edit="'+esc(a.id)+'">'+esc(t("edit"))+'</button><button class="icon-btn" type="button" data-cms-approve="'+esc(a.id)+'">'+esc(t("approve"))+'</button><button class="icon-btn" type="button" data-cms-del="'+esc(a.id)+'">'+esc(t("del"))+"</button></div></div>").join(""):'<p class="note">'+esc(t("cmsEmpty"))+"</p>";
+ const now=Date.now();
+ const pub=list.filter(a=>(a.status==="approved"||a.status==="scheduled")&&(!a.when||Date.parse(a.when)<=now));
+ $("#local-articles-section").hidden=!pub.length;
+ $("#local-articles").innerHTML=pub.map(a=>'<article class="card"><div class="badges"><span class="badge kev">'+esc(a.category)+'</span></div><h3>'+esc(a.headline)+"</h3><p>"+esc(a.body.slice(0,260))+'</p><div class="meta"><span>'+esc(a.author||"Murtaza Media Network Editorial Desk")+"</span><span>"+esc((a.when||a.created||"").slice(0,10))+"</span></div></article>").join("");
+}
+function renderCats(){
+ $("#cat-nav").innerHTML=CATS.map(c=>'<button class="cat-btn'+(c.id===currentCat?" active":"")+'" type="button" data-cat="'+c.id+'">'+esc(lang==="ar"?c.ar:c.en)+"</button>").join("");
+ $("#cms-category").innerHTML=CATS.map(c=>'<option value="'+esc(c.en)+'">'+esc(lang==="ar"?c.ar:c.en)+"</option>").join("");
+}
+function applyLang(){
+ document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ $("#lang-toggle").textContent=lang==="ar"?"English":"العربية";
+ $$("[data-i18n]").forEach(el=>{el.innerHTML=t(el.dataset.i18n)});
+ $$("[data-i18n-ph]").forEach(el=>{el.placeholder=t(el.dataset.i18nPh)});
+ $$("[data-lang-block]").forEach(el=>{el.hidden=el.dataset.langBlock!==lang});
+ $("#today-line").textContent=new Date().toLocaleDateString(lang==="ar"?"ar-EG":"en-GB",{weekday:"long",year:"numeric",month:"long",day:"numeric"});
+ $("#profile-share").innerHTML="<b>"+esc(t("share"))+":</b>"+shareLinks("CYBER FRONT — Mortada profile","https://murtaza-omr.github.io/cyber-front-news/#profile");
+ renderCats();renderCerts();renderStats();renderFeed();renderResearchers();renderLibrary();renderCMS();
+}
+async function loadAll(){
+ sourceErrors={};
+ $("#feed").innerHTML='<div class="state"><div class="spinner"></div>'+esc(t("loading"))+"</div>";
+ const jobs=[["CISA KEV",loadKEV],["NVD",loadNVD],["Hacker News",loadResearchersHN]];
+ await Promise.all(jobs.map(async([name,fn])=>{try{await fn()}catch(e){sourceErrors[name]=String(e&&e.message||e)}}));
+ firstLoadDone=true;populateVendors();renderStats();renderTicker();renderFeed();renderResearchers();
+}
+async function selectCat(id){
+ currentCat=id;shown=24;renderCats();
+ const cat=CATS.find(c=>c.id===id);
+ if(id==="cve"){$("#feed-title").textContent=t("feedTitle");$("#feed-sub").textContent=t("feedSub");renderFeed();return}
+ $("#feed-title").textContent=lang==="ar"?cat.ar:cat.en;$("#feed-sub").textContent=t("hnFeed");
+ if(!hnCache[id]){$("#feed").innerHTML='<div class="state"><div class="spinner"></div>'+esc(t("loading"))+"</div>";
+  try{await loadHN(cat);delete sourceErrors["Hacker News"]}catch(e){sourceErrors["Hacker News"]=String(e&&e.message||e)}}
+ renderFeed();renderResearchers();
+}
+/* events */
+document.addEventListener("click",e=>{
+ const cat=e.target.closest("[data-cat]");if(cat){selectCat(cat.dataset.cat);$("#feed-section").scrollIntoView({behavior:"smooth"});return}
+ const rd=e.target.closest("[data-read]");if(rd){openReader(findItem(rd.dataset.read));return}
+ const bk=e.target.closest("[data-bookmark]");if(bk){const it=findItem(bk.dataset.bookmark);let bm=store.get("bookmarks",[]);if(bm.some(b=>b.id===it.id))bm=bm.filter(b=>b.id!==it.id);else bm.unshift({id:it.id,title:it.title,url:it.url,date:it.date,source:it.sourceName});store.set("bookmarks",bm);renderFeed();renderLibrary();return}
+ const cp=e.target.closest("[data-copy]");if(cp){if(navigator.clipboard)navigator.clipboard.writeText(cp.dataset.copy);toast(t("copied"));return}
+ if(e.target.closest("[data-retry]")){loadAll();return}
+ const cert=e.target.closest("[data-cert]");if(cert){const c=CERTS[+cert.dataset.cert];$("#lightbox-img").src=c.img;$("#lightbox-img").alt=c.title;$("#lightbox-cap").textContent=c.title+" — "+c.date+" · "+t("certSubmitted");$("#lightbox").classList.add("open");return}
+ const ed=e.target.closest("[data-cms-edit]");if(ed){const a=cmsArticles().find(x=>x.id===ed.dataset.cmsEdit);if(a){$("#cms-id").value=a.id;$("#cms-headline").value=a.headline;$("#cms-body").value=a.body;$("#cms-author").value=a.author||"";$("#cms-when").value=a.when||"";$("#cms-status").value=a.status;$("#cms-category").value=a.category}return}
+ const ap=e.target.closest("[data-cms-approve]");if(ap){const list=cmsArticles().map(a=>a.id===ap.dataset.cmsApprove?{...a,status:"approved"}:a);store.set("cms",list);renderCMS();toast(t("saved"));return}
+ const del=e.target.closest("[data-cms-del]");if(del){store.set("cms",cmsArticles().filter(a=>a.id!==del.dataset.cmsDel));renderCMS();return}
+});
+$("#lang-toggle").onclick=()=>{lang=lang==="ar"?"en":"ar";store.set("lang",lang);applyLang();if(currentCat!=="cve")selectCat(currentCat)};
+["f-search","f-source","f-severity","f-vendor","f-ransom"].forEach(id=>{$("#"+id).addEventListener("input",()=>{shown=24;renderFeed()});$("#"+id).addEventListener("change",()=>{shown=24;renderFeed()})});
+$("#f-reset").onclick=()=>{$("#f-search").value="";$("#f-source").value="all";$("#f-severity").value="all";$("#f-vendor").value="all";$("#f-ransom").checked=false;shown=24;renderFeed()};
+$("#load-more").onclick=()=>{shown+=24;renderFeed()};
+$("#reader-bg").addEventListener("click",e=>{if(e.target.id==="reader-bg")e.target.classList.remove("open")});
+$("#lightbox-close").onclick=()=>$("#lightbox").classList.remove("open");
+$("#lightbox").addEventListener("click",e=>{if(e.target.id==="lightbox")e.target.classList.remove("open")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#reader-bg").classList.remove("open");$("#lightbox").classList.remove("open")}});
+$("#history-clear").onclick=()=>{store.set("history",[]);renderLibrary()};
+$("#newsletter-form").onsubmit=e=>{e.preventDefault();store.set("newsletter",$("#newsletter-email").value.trim());renderLibrary();toast(t("saved"))};
+$("#cms-form").onsubmit=e=>{e.preventDefault();const id=$("#cms-id").value||("a"+Date.now());
+ const art={id,headline:$("#cms-headline").value.trim(),body:$("#cms-body").value.trim(),author:$("#cms-author").value.trim()||"Murtaza Media Network Editorial Desk",category:$("#cms-category").value,when:$("#cms-when").value,status:$("#cms-status").value,created:new Date().toISOString()};
+ const list=cmsArticles();const i=list.findIndex(a=>a.id===id);if(i>=0)list[i]=art;else list.unshift(art);
+ store.set("cms",list);e.target.reset();$("#cms-id").value="";renderCMS();toast(t("saved"))};
+$("#cms-clear").onclick=()=>{$("#cms-form").reset();$("#cms-id").value=""};
+
+/* Sabouna AI */
+const pupils=$$(".pupil");
+function moveEyes(x,y){const r=$("#sabouna-ball").getBoundingClientRect();const cx=r.left+r.width/2,cy=r.top+r.height/2;const dx=x-cx,dy=y-cy;const d=Math.hypot(dx,dy)||1;const m=Math.min(4,d/40);pupils.forEach(p=>{p.style.transform="translate("+(dx/d*m)+"px,"+(dy/d*m)+"px)"})}
+document.addEventListener("pointermove",e=>moveEyes(e.clientX,e.clientY));
+document.addEventListener("touchmove",e=>{if(e.touches[0])moveEyes(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
+let sabHistory=[];
+function sabMsg(text,who){const d=document.createElement("div");d.className="msg "+who;d.textContent=text;$("#sabouna-msgs").appendChild(d);$("#sabouna-msgs").scrollTop=1e9;return d}
+$("#sabouna-ball").onclick=()=>{const p=$("#sabouna-panel");p.classList.toggle("open");if(p.classList.contains("open")&&!sabHistory.length){sabMsg(t("sabHello"),"bot")}};
+function localAnswer(q){
+ const s=q.toLowerCase();
+ const crit=nvdItems.filter(i=>i.severity==="CRITICAL"),high=nvdItems.filter(i=>i.severity==="HIGH"),ran=kevItems.filter(i=>i.ransom);
+ if(/critical|حرج/.test(s))return (lang==="ar"?"في آخر 7 أيام من NVD: ":"In the last 7 days of NVD: ")+crit.length+" CRITICAL, "+high.length+" HIGH. "+crit.slice(0,3).map(i=>i.title+" (CVSS "+i.score+")").join(", ");
+ if(/ransom|فدية/.test(s))return (lang==="ar"?"ثغرات KEV المرتبطة بحملات فدية: ":"KEV vulnerabilities linked to ransomware campaigns: ")+ran.length+" / "+kevItems.length+".";
+ if(/kev|cisa|مستغل/.test(s))return (lang==="ar"?"إجمالي كتالوج CISA KEV المحمّل: ":"Loaded CISA KEV catalog total: ")+kevItems.length+(lang==="ar"?" ثغرة معروفة الاستغلال.":" known-exploited vulnerabilities.");
+ if(/mortada|مرتضى|certificate|شهاد/.test(s))return lang==="ar"?"مرتضى مطوّر برمجيات وطالب أمن سيبراني عراقي؛ برنامجه اليومي منذ 2026-12-15 يشمل مشروعي أمن دفاعي يوميًا ضمن 10 مشاريع. الشهادات المعروضة هنا مقدمة منه ولم تتحقق الشبكة منها بشكل مستقل. ملفه الكامل في قسم «ملف باحث» أعلاه.":"Mortada is an Iraqi software developer and cybersecurity student; his daily program since 2026-12-15 includes 2 defensive cybersecurity projects a day among 10. Certificates shown here were submitted by him and not independently verified by the network. See the Researcher Profile section above.";
+ if(/remediat|patch|معالج|إصلاح/.test(s))return lang==="ar"?"افتح أي بطاقة KEV وستجد إجراء CISA المطلوب وموعد المعالجة، وبطاقات NVD تحمل مراجع الإصلاح الرسمية. القاعدة: حدّث وفق تعليمات المورّد أو أوقف استخدام المنتج إن لم تتوفر معالجة.":"Open any KEV card for CISA's required action and due date; NVD cards carry official remediation references. Rule: patch per vendor instructions, or discontinue use if no mitigation exists.";
+ if(/contact|تواصل|instagram|هاتف/.test(s))return "Instagram @hd34 · +17633422732 · +447576061496 · GitHub Murtaza-omr";
+ if(/categor|قسم|أقسام/.test(s))return CATS.map(c=>lang==="ar"?c.ar:c.en).join(" · ");
+ return null;
+}
+$("#sabouna-form").onsubmit=async e=>{
+ e.preventDefault();const input=$("#sabouna-input");const q=input.value.trim();if(!q)return;input.value="";
+ sabMsg(q,"user");sabHistory.push({role:"user",content:q});
+ const local=localAnswer(q);
+ if(local){sabMsg(local,"bot");sabHistory.push({role:"assistant",content:local});return}
+ const wait=sabMsg("…","bot");
+ try{
+  const r=await fetch("https://sabouna-ai-production.up.railway.app/api/assistant/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:q,project:"CYBER FRONT",lang:lang,history:sabHistory.slice(-10)})});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  const data=await r.json();const ans=data.reply||data.answer||data.message||data.content||"";
+  if(!ans)throw new Error("empty");
+  wait.textContent=ans;sabHistory.push({role:"assistant",content:ans});
+ }catch(err){wait.textContent=t("sabFail")}
+ $("#sabouna-msgs").scrollTop=1e9;
+};
+
+applyLang();
+loadAll();
+</script>
+</body>
+</html>
