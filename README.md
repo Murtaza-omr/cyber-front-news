@@ -5,7 +5,7 @@ Defensive and analytical coverage only.
 
 - **Preview:** https://murtaza-omr.github.io/cyber-front-news/
 - **Repository:** https://github.com/Murtaza-omr/cyber-front-news
-- **Credit:** المبرمج مرتضى / Programmer Mortada
+- **Credit:** المطور مرتضى / Developer Mortada
 - **Contact:** Instagram [@hd34](https://www.instagram.com/hd34) · [+17633422732](tel:+17633422732) · [+447576061496](tel:+447576061496)
 
 ## What it is
